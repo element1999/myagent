@@ -1,0 +1,78 @@
+{
+  "id": "plan_1771579232",
+  "name": "任务执行计划: 今天的天气",
+  "description": "为任务生成的详细执行计划: 今天的天气",
+  "tasks": [
+    {
+      "id": "task_1",
+      "name": "执行今天的天气",
+      "description": "今天的天气",
+      "priority": 1,
+      "status": "pending",
+      "subtasks": [
+        {
+          "id": "subtask_1",
+          "name": "分析任务需求",
+          "description": "详细分析任务的具体需求和目标",
+          "priority": 1,
+          "status": "pending",
+          "subtasks": [],
+          "tools": [],
+          "estimated_time": 5,
+          "created_at": 1771579232.9980865,
+          "updated_at": 1771579232.998087
+        },
+        {
+          "id": "subtask_2",
+          "name": "收集相关信息",
+          "description": "收集与任务相关的信息和资源",
+          "priority": 2,
+          "status": "pending",
+          "subtasks": [],
+          "tools": [
+            "file_read",
+            "command"
+          ],
+          "estimated_time": 10,
+          "created_at": 1771579232.998094,
+          "updated_at": 1771579232.9980943
+        },
+        {
+          "id": "subtask_3",
+          "name": "执行任务",
+          "description": "根据计划执行具体任务",
+          "priority": 3,
+          "status": "pending",
+          "subtasks": [],
+          "tools": [
+            "command"
+          ],
+          "estimated_time": 15,
+          "created_at": 1771579232.998097,
+          "updated_at": 1771579232.9980972
+        },
+        {
+          "id": "subtask_4",
+          "name": "验证结果",
+          "description": "验证任务执行结果是否符合要求",
+          "priority": 4,
+          "status": "pending",
+          "subtasks": [],
+          "tools": [],
+          "estimated_time": 5,
+          "created_at": 1771579232.998099,
+          "updated_at": 1771579232.998099
+        }
+      ],
+      "tools": [
+        "file_read",
+        "command"
+      ],
+      "estimated_time": 35,
+      "created_at": 1771579232.9981022,
+      "updated_at": 1771579232.9981022
+    }
+  ],
+  "created_at": 1771579232.9981089,
+  "updated_at": 1771579232.998109
+}

@@ -1,0 +1,25 @@
+# 项目依赖
+# 核心依赖
+requests
+pydantic
+pydantic-settings
+openai
+
+# 工具依赖
+python-dotenv
+pyyaml
+
+# 开发依赖
+pytest
+black
+flake8
+isort
+
+# 界面依赖
+rich
+
+# 向量搜索依赖
+fastembed
+
+# 记忆系统依赖
+filelock

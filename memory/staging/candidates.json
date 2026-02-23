@@ -1,0 +1,129 @@
+[
+  {
+    "id": "candidate_1771592337_8",
+    "content": "我使用VS Code作为编辑器",
+    "category": "preference",
+    "confidence": 0.8,
+    "source": {
+      "type": "test"
+    },
+    "created_at": 1771592337.7573602,
+    "status": "approve",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "我喜欢使用Python进行编程",
+    "category": "preference",
+    "confidence": 0.95,
+    "source": {
+      "type": "explicit_instruction",
+      "turns": 10
+    },
+    "created_at": 1771592376.3590307,
+    "status": "approve",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "我喜欢使用Python进行编程' 的响应",
+    "category": "preference",
+    "confidence": 0.95,
+    "source": {
+      "type": "explicit_instruction",
+      "turns": 10
+    },
+    "created_at": 1771592376.360774,
+    "status": "pending",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "我的邮箱是 test@example.com",
+    "category": "preference",
+    "confidence": 0.95,
+    "source": {
+      "type": "explicit_instruction",
+      "turns": 10
+    },
+    "created_at": 1771592376.3623612,
+    "status": "pending",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "我的邮箱是 test@example.com' 的响应",
+    "category": "preference",
+    "confidence": 0.95,
+    "source": {
+      "type": "explicit_instruction",
+      "turns": 10
+    },
+    "created_at": 1771592376.3636308,
+    "status": "pending",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "## Turn 2026-02-20T20:58:57.753965\n\n### User\n测试消息 24\n\n### Assistant\n响应 24\n\n\n## Turn 2026-02-20T20:59:34.349499\n\n### User\n你好，我是测试用户\n\n### Assistant\n这是对 '你好，我是测试用户' 的响应\n\n\n## Turn 2026-02-20T20:59:34.550408\n\n### User\n记住：我喜欢使用Python进行编程\n\n### Assistant\n这是对 '记住：我喜欢使用Python进行编程' 的响应\n\n\n## Turn 2026-02-20T20:59:34.751297\n\n### User\n记住：我的邮箱是 test@example.com\n\n### Assistant\n这是对 '记住：我的邮箱是 test@example.com' 的响应\n\n\n## Turn 2026-02-20T20:59:34.952196\n\n### User\n如何使用Python的列表推导式？\n\n### Assistant\n这是对 '如何使用Python的列表推导式？' 的响应\n\n\n## Turn 2026-02-20T20:59:35.152988\n\n### User\n不对，应该是使用方括号而不是圆括号\n\n### Assistant\n这是对 '不对，应该是使用方括号而不是圆括号' 的响应\n\n\n## Turn 2026-02-20T20:59:35.353975\n\n### User\n我通常在早上9点开始工作\n\n### Assistant\n这是对 '我通常在早上9点开始工作' 的响应\n\n\n## Turn 2026-02-20T20:59:35.554915\n\n### User\n我总是使用VS Code作为编辑器\n\n### Assistant\n这是对 '我总是使用VS Code作为编辑器' 的响应\n\n\n## Turn 2026-02-20T20:59:35.755850\n\n### User\n我一般喜欢使用FastAPI构建API\n\n### Assistant\n这是对 '我一般喜欢使用FastAPI构建API' 的响应\n\n\n## Turn 2026-02-20T20:59:35.956723\n\n### User\n最佳实践是使用虚拟环境\n\n### Assistant\n这是对 '最佳实践是使用虚拟环境' 的响应\n\n\n## Turn 2026-02-20T20:59:36.157745\n\n### User\n测试完成，谢谢\n\n### Assistant\n这是对 '测试完成，谢谢' 的响应\n\n",
+    "category": "correction",
+    "confidence": 0.9,
+    "source": {
+      "type": "correction",
+      "turns": 10
+    },
+    "created_at": 1771592376.3649516,
+    "status": "pending",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "## Turn 2026-02-20T20:58:57.753965\n\n### User\n测试消息 24\n\n### Assistant\n响应 24\n\n\n## Turn 2026-02-20T20:59:34.349499\n\n### User\n你好，我是测试用户\n\n### Assistant\n这是对 '你好，我是测试用户' 的响应\n\n\n## Turn 2026-02-20T20:59:34.550408\n\n### User\n记住：我喜欢使用Python进行编程\n\n### Assistant\n这是对 '记住：我喜欢使用Python进行编程' 的响应\n\n\n## Turn 2026-02-20T20:59:34.751297\n\n### User\n记住：我的邮箱是 test@example.com\n\n### Assistant\n这是对 '记住：我的邮箱是 test@example.com' 的响应\n\n\n## Turn 2026-02-20T20:59:34.952196\n\n### User\n如何使用Python的列表推导式？\n\n### Assistant\n这是对 '如何使用Python的列表推导式？' 的响应\n\n\n## Turn 2026-02-20T20:59:35.152988\n\n### User\n不对，应该是使用方括号而不是圆括号\n\n### Assistant\n这是对 '不对，应该是使用方括号而不是圆括号' 的响应\n\n\n## Turn 2026-02-20T20:59:35.353975\n\n### User\n我通常在早上9点开始工作\n\n### Assistant\n这是对 '我通常在早上9点开始工作' 的响应\n\n\n## Turn 2026-02-20T20:59:35.554915\n\n### User\n我总是使用VS Code作为编辑器\n\n### Assistant\n这是对 '我总是使用VS Code作为编辑器' 的响应\n\n\n## Turn 2026-02-20T20:59:35.755850\n\n### User\n我一般喜欢使用FastAPI构建API\n\n### Assistant\n这是对 '我一般喜欢使用FastAPI构建API' 的响应\n\n\n## Turn 2026-02-20T20:59:35.956723\n\n### User\n最佳实践是使用虚拟环境\n\n### Assistant\n这是对 '最佳实践是使用虚拟环境' 的响应\n\n\n## Turn 2026-02-20T20:59:36.157745\n\n### User\n测试完成，谢谢\n\n### Assistant\n这是对 '测试完成，谢谢' 的响应\n\n",
+    "category": "success",
+    "confidence": 0.75,
+    "source": {
+      "type": "success_verification",
+      "turns": 10
+    },
+    "created_at": 1771592376.3663423,
+    "status": "pending",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "## Turn 2026-02-20T20:59:35.554915\n\n### User\n我总是使用VS Code作为编辑器\n\n### Assistant\n这是对 '我总是使用VS Code作为编辑器' 的响应\n\n\n## Turn 2026-02-20T20:59:35.755850\n\n### User\n我一般喜欢使用FastAPI构建API\n\n### Assistant\n这是对 '我一般喜欢使用FastAPI构建API' 的响应\n\n\n## Turn 2026-02-20T20:59:35.956723\n\n### User\n最佳实践是使用虚拟环境\n\n### Assistant\n这是对 '最佳实践是使用虚拟环境' 的响应\n\n\n## Turn 2026-02-20T20:59:36.157745\n\n### User\n测试完成，谢谢\n\n### Assistant\n这是对 '测试完成，谢谢' 的响应\n\n",
+    "category": "success",
+    "confidence": 0.75,
+    "source": {
+      "type": "success_verification",
+      "turns": 3
+    },
+    "created_at": 1771592376.376805,
+    "status": "pending",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "我喜欢使用Python进行编程",
+    "category": "preference",
+    "confidence": 0.95,
+    "source": {
+      "type": "test"
+    },
+    "created_at": 1771592376.404981,
+    "status": "pending",
+    "edited_content": null
+  },
+  {
+    "id": "candidate_1771592376_9",
+    "content": "我使用VS Code作为编辑器",
+    "category": "preference",
+    "confidence": 0.8,
+    "source": {
+      "type": "test"
+    },
+    "created_at": 1771592376.4066815,
+    "status": "pending",
+    "edited_content": null
+  }
+]
